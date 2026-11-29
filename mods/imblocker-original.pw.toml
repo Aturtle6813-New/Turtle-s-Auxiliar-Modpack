@@ -1,13 +1,13 @@
 name = "IMBlocker"
-filename = "IMBlocker-7.3.3-fabric-26.1+.jar"
+filename = "IMBlocker-7.3.4-fabric-26.1+.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/WMDesFsZ/versions/1EtbGEAW/IMBlocker-7.3.3-fabric-26.1%2B.jar"
+url = "https://cdn.modrinth.com/data/WMDesFsZ/versions/ItyT6CSP/IMBlocker-7.3.4-fabric-26.1%2B.jar"
 hash-format = "sha512"
-hash = "e3d9707cf4180a068855887296c784aad0da8d7d6dc4f269d5a15e454128f139c99c5b1ecca4cd7144d58e783c4d25c04126502c9b2f1b21326077217a33efe6"
+hash = "be7558373236604a0d3536903236613494a6230f92f9a10fbeed3535c4b8a758f472068e11c514a2849a872c99eb0c9bcb68601a5ae13204ae7e78601743f1eb"
 
 [update]
 [update.modrinth]
 mod-id = "WMDesFsZ"
-version = "1EtbGEAW"
+version = "ItyT6CSP"

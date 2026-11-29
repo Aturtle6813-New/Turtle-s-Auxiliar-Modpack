@@ -357,7 +357,7 @@ metafile = true
 
 [[files]]
 file = "mods/imblocker-original.pw.toml"
-hash = "4aa1944da7b93f2bf1cd758b21de53d8ca99935633f4a615250936c90584f23f"
+hash = "7bf5269a55621091bd3a6c91d0c4c365c4d2cc9f7a02519811ea07450c64df5a"
 metafile = true
 
 [[files]]
@@ -453,6 +453,11 @@ metafile = true
 [[files]]
 file = "mods/mcwifipnp.pw.toml"
 hash = "c0af76a33102abcc4d19382eaf4a5fbaeddad91645ff6343e3e7267da46a86f9"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "b4eee8204d2dd73e626cec0c0687595ba40370ae95a40b56fc6874c951c05633"
 metafile = true
 
 [[files]]
