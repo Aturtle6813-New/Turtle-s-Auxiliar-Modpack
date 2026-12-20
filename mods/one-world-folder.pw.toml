@@ -1,13 +1,13 @@
 name = "One World Folder"
-filename = "oneworldfolder-1.1.4-26.3.jar"
+filename = "oneworldfolder-1.1.5-26.4.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/JL35Xbzz/versions/T7GQjqQ8/oneworldfolder-1.1.4-26.3.jar"
+url = "https://cdn.modrinth.com/data/JL35Xbzz/versions/6yf3WyK4/oneworldfolder-1.1.5-26.4.1.jar"
 hash-format = "sha512"
-hash = "cbddd3e38ad5b2c2a8c58b525eed40502005469f96f0702987b21790dc8a7112a2406110e4a859df4a2285b81badb30323971f82c8260b974f221977b97f0a61"
+hash = "83ac13e2a5704038e3d12a51a9aa2ec92ec3396ae8e986c923eae3d99b878565acd38533270b759149f331118ff019fbc46dec836216abfcec18f8f77a00e53e"
 
 [update]
 [update.modrinth]
 mod-id = "JL35Xbzz"
-version = "T7GQjqQ8"
+version = "6yf3WyK4"

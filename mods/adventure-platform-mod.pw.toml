@@ -1,13 +1,13 @@
 name = "adventure-platform-mod"
-filename = "adventure-platform-fabric-7.2.0.jar"
+filename = "adventure-platform-fabric-7.3.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/O5VsIpQY/versions/GJJzMDHS/adventure-platform-fabric-7.2.0.jar"
+url = "https://cdn.modrinth.com/data/O5VsIpQY/versions/7bo81n3D/adventure-platform-fabric-7.3.0.jar"
 hash-format = "sha512"
-hash = "960f78cfa3f02cf71460909acaa3fa721cbed6a2f55ffcc9c865ab6fc3a6326a9f88700bd91ee7ea9c105dcf7d93770aa39153904c847e0f0dacd01ad284354c"
+hash = "c2d082c5888ea31be3dfdaa34ce7a11745ba15466742c777f0a2187b2130c77ba349141deeda455ac1ce6dd948963ba150842209d918956b8f9ec9043e110bbf"
 
 [update]
 [update.modrinth]
 mod-id = "O5VsIpQY"
-version = "GJJzMDHS"
+version = "7bo81n3D"

@@ -1,16 +1,16 @@
 name = "Caxton"
-filename = "caxton-fabric-26.3-1.2.0-alpha.3.jar"
+filename = "caxton-fabric-26.4-1.3.0-beta.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/k8iIgzXE/versions/oWdmFHba/caxton-fabric-26.3-1.2.0-alpha.3.jar"
+url = "https://cdn.modrinth.com/data/k8iIgzXE/versions/ZGRdCuGm/caxton-fabric-26.4-1.3.0-beta.1.jar"
 hash-format = "sha512"
-hash = "f27263ec50baa455e599e5c2a749de546e82af62b6bc9e521cce9d170138b789b555c3e968b9b441acbc22c905fd073cd28a12d912bde16b664b8a5f64aab048"
+hash = "10e24477de5bca01c7f1cc9a0e7c67838622f3d2322087766876f957be75ba2710a91c39c5842d9927b4f49c2cffed122aedda2c83abfbad09e59a57bbbb4e29"
 
 [update]
 [update.modrinth]
 mod-id = "k8iIgzXE"
-version = "oWdmFHba"
+version = "ZGRdCuGm"
 
 [option]
 optional = true

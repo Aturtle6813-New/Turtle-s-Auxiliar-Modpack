@@ -1,13 +1,13 @@
 name = "I18nAutoUpdateMod"
-filename = "I18nAutoUpdateMod-1.2.0-all.jar"
+filename = "I18nAutoUpdateMod-1.3.0-all.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/mEn7eS3l/versions/qshXWKBm/I18nAutoUpdateMod-1.2.0-all.jar"
+url = "https://cdn.modrinth.com/data/mEn7eS3l/versions/X4miZyik/I18nAutoUpdateMod-1.3.0-all.jar"
 hash-format = "sha512"
-hash = "bfe0d81e5693584a41a8060c59d4998ffe75e424167ac42d4f23b5fdfd764bf49ecf3845843cccf00de9df1fad7827559fa0fd701926fb7fa740860d5521fd6b"
+hash = "e8fb7a56410a303197ec599efe7190a92d1544d732030f0b0587221858c33458db2bca4d8c0b4a951deaf0e04227e45a5e57d40aac3e29786701f2fb956d7e0a"
 
 [update]
 [update.modrinth]
 mod-id = "mEn7eS3l"
-version = "qshXWKBm"
+version = "X4miZyik"

@@ -1,13 +1,13 @@
 name = "Vanilla Permissions"
-filename = "vanilla-permissions-0.3.6+26.1.2.jar"
+filename = "vanilla-permissions-0.4.1+26.4.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/fdZkP5Bb/versions/bpq3ZDRl/vanilla-permissions-0.3.6%2B26.1.2.jar"
+url = "https://cdn.modrinth.com/data/fdZkP5Bb/versions/i4SC6M3a/vanilla-permissions-0.4.1%2B26.4.jar"
 hash-format = "sha512"
-hash = "f541fcb459e6b315c87b8de446a1c6bbb3ddf7b06317c5fe1e64a8bd26460dd7e206545beaeb565c5036fb321398c986462cd5913305068bdd9190ead367ce93"
+hash = "50282d902713dfbce4116ff3763c4f403fa3f50b45418e582dcd2c5107549943be702af29777d21ef96e2fd7bcb3956495ec3ff3068aae2f30d8c5c0502116bf"
 
 [update]
 [update.modrinth]
 mod-id = "fdZkP5Bb"
-version = "bpq3ZDRl"
+version = "i4SC6M3a"

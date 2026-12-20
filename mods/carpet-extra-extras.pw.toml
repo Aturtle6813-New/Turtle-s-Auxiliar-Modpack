@@ -1,13 +1,13 @@
 name = "Carpet Extra Extras"
-filename = "carpet-extra-extras-26.3-1.5.0.jar"
+filename = "carpet-extra-extras-26.4-1.5.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/2O3YTVOd/versions/qTP1zKGB/carpet-extra-extras-26.3-1.5.0.jar"
+url = "https://cdn.modrinth.com/data/2O3YTVOd/versions/T7pPXnwy/carpet-extra-extras-26.4-1.5.3.jar"
 hash-format = "sha512"
-hash = "8e8514d81c2c7caefc33aafaa38f06fefc587ae8cc4b82bf222d18b5bc5bd056ac1c73b085460be57ddcdda47e7e54bacc10dbcaa175533b881b5ebba98e3dda"
+hash = "694103b8b0f2a631a83c76be9bd8e4b99a36b4582958a0f836ad041573a2cb9778c8c623f20dd5d0eb66a38e6eaca63133f687bdf38e7bdb64e1a828dd8a7a14"
 
 [update]
 [update.modrinth]
 mod-id = "2O3YTVOd"
-version = "qTP1zKGB"
+version = "T7pPXnwy"

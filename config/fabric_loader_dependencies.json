@@ -10,6 +10,16 @@
       "-depends": {
         "sodium": ""
       }
+    },
+    "litematica-printer": {
+      "-depends": {
+        "minecraft": ""
+      }
+    },
+    "debugify": {
+      "-depends": {
+        "minecraft": ""
+      }
     }
   }
 }

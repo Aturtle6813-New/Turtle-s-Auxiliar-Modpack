@@ -1,13 +1,13 @@
 name = "rE-oCd"
-filename = "rE-oCd-263.zip"
+filename = "rE-oCd-264.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/lkoaSYls/versions/7a17Zk1U/rE-oCd-263.zip"
+url = "https://cdn.modrinth.com/data/lkoaSYls/versions/IVNv3n1w/rE-oCd-264.zip"
 hash-format = "sha512"
-hash = "c5e94ac84ebd4d1a1aa35f7358e78c266847a9954a2a47ff01fb2fa8f5fc420b0fa5dad39d2a978bf2bd3d4b29849506f5228cba06fa52f1380515b1bf8041e7"
+hash = "a151c87c8e50dd8a3d56c66a89d58b0d5a8c3ffe0cc8f6ab6a4f919614940541e12b678338c4cadd88ccce3fb5ab7e14e55b7e3cd54d632390d887ead66d8a7e"
 
 [update]
 [update.modrinth]
 mod-id = "lkoaSYls"
-version = "7a17Zk1U"
+version = "IVNv3n1w"

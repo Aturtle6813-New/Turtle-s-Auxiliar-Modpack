@@ -1,13 +1,13 @@
 name = "Carpet AMS Addition"
-filename = "carpet-ams-addition-v26.4-beta.4-mc26.3.jar"
+filename = "carpet-ams-addition-v26.4-mc26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/q4fx1eTg/versions/CQff8tj6/carpet-ams-addition-v26.4-beta.4-mc26.3.jar"
+url = "https://cdn.modrinth.com/data/q4fx1eTg/versions/pnrHfhpE/carpet-ams-addition-v26.4-mc26.4.jar"
 hash-format = "sha512"
-hash = "a24d6308f9f8a15f770ccc2f7bc14fac51a8b88268686078a28c52ee85c9940fe1a0fb43b0eb46ab034c03456e320f2b67c77108c96956abe457d4bc9e7bdf0b"
+hash = "baf5efd9d177fe218b666d070301a35aa6981df73e06fc473e6ae04893b78f0e69b7b3dce72eabd33203e0851a0e2890b000611683d9902e924a6380d3df6b76"
 
 [update]
 [update.modrinth]
 mod-id = "q4fx1eTg"
-version = "CQff8tj6"
+version = "pnrHfhpE"

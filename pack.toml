@@ -1,13 +1,16 @@
 name = "Turtle's Auxiliar Modpack"
 author = "Aturtle6813"
-version = "mc26.3-26.3.2"
+version = "mc26.4-26.4.1-alpha.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "1ec299126f6dba8435864db17a2bebe41d047ca7bb284e0af66516fe4248ff89"
+hash = "7e6689eb7b5150f47b6d62882682aca273ae65761318911e1484542f85febe98"
 
 [versions]
 fabric = "0.20.1"
-minecraft = "26.3"
+minecraft = "26.4.1"
+
+[options]
+acceptable-game-versions = ["26.4"]

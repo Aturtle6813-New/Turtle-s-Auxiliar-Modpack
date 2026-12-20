@@ -1,13 +1,13 @@
 name = "ChainVeinFabric"
-filename = "ChainVeinFabric-4.1.2+26.3.jar"
+filename = "ChainVeinFabric-4.2.0+26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/IvV62p73/versions/43IOXU8i/ChainVeinFabric-4.1.2%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/IvV62p73/versions/Jt5Ngm5P/ChainVeinFabric-4.2.0%2B26.4.jar"
 hash-format = "sha512"
-hash = "847d55bb954eaa85a2c1c7c9c87d85ccfbd61be31f2894f5d5e8cab3964c2e253848da4ba1324171a963f0c2200942b343e039b21b34f2dc189555c97f11ce9c"
+hash = "367d655878f4d2a44c3d5e6a1f16481b133ff58411349c846445a04149126bbbe8d583e080bbee5242c946b3d7d4f9a65aadefc52ed1f5160f7719e32fa9a122"
 
 [update]
 [update.modrinth]
 mod-id = "IvV62p73"
-version = "43IOXU8i"
+version = "Jt5Ngm5P"
